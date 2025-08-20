@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Delivery Address</title>
+<style>
+    body {
+        font-family: 'Urbanist', Arial, sans-serif;
+        background: #f9f9f9;
+        margin: 0;
+    }
+    /* Sticky top bar */
+    .top-bar {
+        position: sticky;
+        top: 0;
+        background: white;
+        padding: 12px 16px;
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid #e0e0e0; /* fine line */
+        z-index: 10;
+    }
+    .back-arrow {
+        font-size: 22px;
+        cursor: pointer;
+        margin-right: 10px;
+    }
+    .top-bar h2 {
+        font-size: 18px;
+        font-weight: 600;
+        margin: 0;
+    }
+    .container {
+        max-width: 100%;
+        margin: auto;
+        background: #fff;
+        padding: 5px;
+        border-top: 1px solid #e0e0e0; /* divider after header */
+    }
+    h3 {
+        font-size: 14px;
+        font-weight: bold;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        
+    }
+    label {
+      
+        font-size: 12px;
+        display: block;
+        margin-top: 15px;
+        margin-bottom: 5px;
+    }
+    input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background: #f6f6f6;
+    }
+    small {
+        font-size: 12px;
+        color: gray;
+        margin-left: 60px;
+    }
+    .section-divider {
+        border-top: 1px solid #e0e0e0; /* thin line */
+        margin: 20px 0;
+    }
+    .save-as {
+        margin-top: 15px;
+    }
+    .save-as strong {
+        display: block;
+        margin-bottom: 6px;
+    }
+    .save-as button {
+        background: #f2f2f2;
+        border: none;
+        padding: 8px 14px;
+        border-radius: 20px;
+        margin-right: 5px;
+        cursor: pointer;
+    }
+    .submit-btn {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        background-color: #0047ff;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        margin-top: 20px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<!-- Sticky Top Bar -->
+<div class="top-bar">
+   <span class="back-arrow" onclick="goBack()">&lt;</span>
+    <h2>Add Delivery Address</h2>
+</div>
+
+<div class="container">
+    <h3>DELIVERY CONTACT DETAILS</h3>
+    <label>Contact Name</label>
+    <input type="text" placeholder="Devraj Rawat">
+
+    <label>Mobile Number</label>
+    <input type="text" placeholder="">
+    <small>We’ll call this number to coordinate pickup</small>
+
+    <label>Email Address</label>
+    <input type="email" placeholder="dr9301381743@gmail.com">
+
+    <div class="section-divider"></div>
+
+    <h3>ADDRESS DETAILS</h3>
+    <label>Flat, Housing no., Building, Apartment</label>
+    <input type="text">
+
+    <label>Area, street, sector</label>
+    <input type="text">
+
+    <label>Pincode</label>
+    <input type="text" placeholder="453555">
+
+    <label>City</label>
+    <input type="text" placeholder="Indore">
+
+    <label>State</label>
+    <input type="text" placeholder="Madhya Pradesh">
+
+    <div class="save-as">
+        <h3>SAVE AS</h3>
+        <button>Home</button>
+        <button>Office</button>
+        <button>Other</button>
+    </div>
+
+    <button class="submit-btn" onclick="nextpage()">Add Delivery Address</button>
+</div>
+<script>
+     function goBack() {
+        window.location.href = "delivery-add.html"; 
+    }
+    function nextpage(){
+    window.location.href = "pickup-delivery-address.html";
+    }
+</script>
+</body>
+</html>

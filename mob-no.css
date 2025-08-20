@@ -1,0 +1,99 @@
+body {
+  font-family: 'Urbanist', Arial, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  
+  width: 100%;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+ header span {
+        cursor: pointer;
+        margin-right: 10px;
+        font-size: 20px;
+    }
+
+.logo {
+  height: 70px;
+  width: auto;
+  display: block;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.phone-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.country-code {
+  background: #f1f1f1;
+  padding: 10px;
+  border-right: 1px solid #ccc;
+}
+
+.phone-input input {
+  border: none;
+  padding: 10px;
+  flex: 1;
+  outline: none;
+}
+
+.checkbox {
+  font-size: 12px;
+  margin-top: 10px;
+  display: block;
+}
+
+.checkbox a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.checkbox a:hover {
+  text-decoration: underline;
+}
+
+.otp-btn {
+  background-color: #0047ff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  width: 100%;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #004ecc;
+}

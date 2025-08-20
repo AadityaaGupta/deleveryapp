@@ -1,0 +1,226 @@
+body {
+  margin: 0;
+  font-family: 'Urbanist', Arial, sans-serif;
+}
+
+/* Header / Banner Section */
+.container {
+  max-width: 100%;
+  margin: auto;
+  color: white;
+      background-image: url('assets/images/hopzy.jpeg');
+      background-color: darkblue;
+      text-align: center;
+      padding-bottom: 20px;
+      height:900px;
+
+}
+
+
+.header {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 60px;
+
+  
+  
+}
+
+.track-btn {
+  background-color: #1f1f1f;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.offer {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 15px 0 50px;
+  margin-right: 100px;
+  text-align: left;
+  padding-left: 20px;
+}
+
+.banner-img {
+  width: 100px;
+  margin: 10px 0 10px 20px;
+}
+
+/* App Store Row */
+
+
+.store-links {
+  display: flex;
+  flex-direction: column; /* stack text above logos */
+  align-items: flex-start; /* align to left */
+  margin-left: 20px;
+  margin-top: 130px;
+}
+
+.logos {
+  display: flex;
+  gap: 4px; /* space between the two logos */
+}
+
+.logos img {
+  height: 30px;
+  cursor: pointer;
+}
+
+
+
+
+/* Form Section */
+.form-section {
+  background-color: #fff;
+  padding: 1px;
+  
+  color: black;
+  margin: auto;
+  max-width: 100%;
+  text-align: left;
+}
+
+.form-section h2 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.location-wrapper {
+  display: flex;
+  align-items: flex-start;
+}
+
+.location-line {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.circle {
+  width: 10px;
+  height: 10px;
+  border: 2px solid #555;
+  border-radius: 50%;
+}
+
+.dotted-line {
+  flex-grow: 1;
+  border-left: 2px dotted #555;
+  height: 30px;
+  margin: 2px 0;
+}
+
+.pin {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: url('assets/images/icon.png') no-repeat center / cover;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.submit-btn {
+  background-color: #0047ff;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background-color: #004ecc;
+}
+
+/* Discount Image */
+.footer-offer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.footer-img {
+  width: 100%;
+  max-width: 335px;
+  height: auto;
+}
+
+/* App Store Buttons under form */
+.app-links {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.app-links img {
+  height: 40px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  background-color: #000a17;
+  padding: 15px 10px;
+  text-align: center;
+  color: white;
+  width: 100%;
+  
+}
+
+.footer-tagline {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer-services {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap; /* Allows wrapping for small devices */
+}
+
+.service-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1 1 80px;
+  min-width: 80px;
+}
+
+.service-item img {
+  max-width: 35px;
+  margin-bottom: 6px;
+}
+
+.service-item p {
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+

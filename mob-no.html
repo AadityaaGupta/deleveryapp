@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enter Mobile Number</title>
+  <link rel="stylesheet" href="mob-no.css">
+</head>
+<body>
+
+  <div class="container">
+    <header class="header">
+       
+      <img  onclick="goBack()" src="assets/images/Hopzy primary black & blue Pin.png" alt="Logo" class="logo">
+    </header>
+
+    <div class="card">
+      <h3>Enter your mobile number</h3>
+      <p class="subtitle">We’ll send you an OTP via SMS to confirm your mobile number.</p>
+
+      <div class="phone-input">
+        <span class="country-code">+91</span>
+        <input type="tel" id="mobileNumber" placeholder="Mobile number" maxlength="10">
+      </div>
+
+      <label class="checkbox">
+        <input type="checkbox" id="agree">
+        I have read and I accept the <a href="#">Privacy Policy</a> & <a href="#">Conditions of Use</a>.
+      </label>
+
+      <button class="otp-btn" id="getOtpBtn">Get OTP</button>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("getOtpBtn").addEventListener("click", function () {
+      const mobile = document.getElementById("mobileNumber").value.trim();
+      const agree = document.getElementById("agree").checked;
+
+      if (mobile.length !== 10) {
+        alert("Please enter a valid 10-digit mobile number.");
+        return;
+      }
+
+      if (!agree) {
+        alert("Please accept Privacy Policy & Conditions of Use.");
+        return;
+      }
+
+      // Redirect to OTP verification page
+      window.location.href = "otp-verification.html";
+    });
+
+    function goBack() {
+        window.location.href = "index.html"; 
+    }
+  </script>
+</body>
+</html>

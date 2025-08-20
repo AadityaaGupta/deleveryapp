@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Address Form</title>
+<style>
+    body {
+        font-family: 'Urbanist', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #fff;
+        color: #333;
+    }
+
+    /* Header */
+    header {
+        display: flex;
+        align-items: center;
+        padding: 15px;
+        border-bottom: 1px solid #ddd;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    header span {
+        cursor: pointer;
+        margin-right: 10px;
+        font-size: 20px;
+    }
+
+    /* Container */
+    .container {
+        max-width: 500px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+        color: #555;
+        font-size: 14px;
+    }
+
+    /* Centered Input Box */
+    .input-box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 12px 15px;
+        margin-bottom: 20px;
+        cursor: pointer;
+        gap: 10px;
+        width: 100%;
+        box-sizing: border-box;
+        background-color: #fff;
+        text-align: center;
+    }
+
+    .input-box img {
+        width: 20px;
+        height: 20px;
+        object-fit: contain;
+    }
+
+    .input-box span {
+        color: #999;
+        font-size: 14px;
+    }
+
+    /* Footer Button */
+    .footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 15px;
+        background-color: #fff;
+        border-top: 1px solid #ddd;
+        text-align: right;
+        box-sizing: border-box;
+    }
+
+    .btn {
+        background-color: #0047ff;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 6px;
+        border: none;
+        font-size: 15px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.2s;
+        margin: 0;
+    }
+
+    .btn:hover {
+        background-color: #1a1c35;
+    }
+
+    @media (max-width: 500px) {
+        .container {
+            padding: 15px;
+        }
+        .btn {
+            width: 100%;
+        }
+        .footer {
+            text-align: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <span onclick="goBack()">&larr;</span> Home
+</header>
+
+<div class="container">
+    <label>Pickup Address</label>
+    <div class="input-box">
+        <img src="assets/images/pickup-icon.png" alt="Pickup">
+        <span>Add Pickup Address</span>
+    </div>
+
+    <label>Delivery Address</label>
+    <div class="input-box">
+        <img src="assets/images/icon.png" alt="Delivery">
+        <span>Add Delivery Address</span>
+    </div>
+</div>
+
+<div class="footer">
+    <button class="btn" onclick="nextPage()">Next</button>
+</div>
+
+<script>
+    function goBack() {
+        window.location.href = "otp-verification.html"; 
+    }
+
+    function nextPage() {
+        window.location.href = "basic-info.html";
+    }
+</script>
+
+</body>
+</html>

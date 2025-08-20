@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hopzy - Payment Details</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo-container">
+        
+        <img src="image/hopzy_logo.png" alt="Hopzy Logo" class="logo-img">
+    </div>
+
+    <div class="stepper">
+        <div class="step completed">
+            <div class="step-circle">✓</div>
+            <span>ADDRESS</span>
+        </div>
+        <div class="step-line"></div>
+        
+        <div class="step completed">
+            <div class="step-circle">✓</div>
+            <span>PACKAGE</span>
+        </div>
+        <div class="step-line"></div>
+        
+        <div class="step completed">
+            <div class="step-circle">✓</div>
+            <span>SCHEDULE</span>
+        </div>
+        <div class="step-line"></div>
+        
+        <div class="step active">
+            <div class="step-circle"></div>
+            <span>SUMMARY</span>
+        </div>
+    </div>
+</header>
+
+
+<div class="main-container">
+    <div class="content-area">
+        
+        <div class="left-column">
+            <div class="card order-summary">
+                <div class="summary-header">
+                    <div class="check-icon">✓</div>
+                    <h4>ADDRESS DETAILS</h4>
+                    <button class="change-btn">CHANGE</button>
+                </div>
+                
+                <div class="address-wrapper">
+                    <div class="address-line-container">
+                        <div class="address-icon pickup"></div>
+                        <div class="dotted-line"></div>
+                        <img src="image/mark.jpg" alt="Delivery Location Icon" class="delivery-marker">
+                    </div>
+                    <div class="address-text-container">
+                        <div class="address-entry">
+                            <div class="text-details">
+                                <p><strong>Devraj Rawat (Pickup)</strong></p>
+                                <p class="subtext">Madhya pradesh - 453555</p>
+                            </div>
+                            <span class="dropdown-arrow">⌄</span>
+                        </div>
+                        <div class="address-entry">
+                            <div class="text-details">
+                                <p><strong>vishal (Delivery)</strong></p>
+                                <p class="subtext">Madhya pradesh - 458775</p>
+                            </div>
+                            <span class="dropdown-arrow">⌄</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary-header">
+                    <div class="check-icon">✓</div>
+                    <h4>PACKAGE DETAILS</h4>
+                    <button class="change-btn">CHANGE</button>
+                </div>
+                
+                <div class="package-summary">
+                    <img src="image/envelope.png" alt="Envelope Icon" class="package-icon-img">
+                    <div class="package-text">
+                        <p><strong>Envelope / Pouch</strong></p>
+                        <p class="package-description">Books & Documents</p>
+                    </div>
+                    <span class="package-weight-badge">UPTO 0.5 KG</span>
+                </div>
+
+                <div class="summary-header">
+                    <div class="check-icon">✓</div>
+                    <h4>PICKUP DATE</h4>
+                    <button class="change-btn">CHANGE</button>
+                </div>
+                
+                <div class="pickup-date-display">
+                    <span class="date-badge">AUG 16</span>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="right-column">
+            <div class="card payment-details">
+                <h3 class="payment-title">Payment Details</h3>
+
+                <div class="insurance-section">
+                    <div class="insurance-checkbox">
+                        <input type="checkbox" id="insurance" checked>
+                        <label for="insurance">Secure your package for just ₹100</label>
+                    </div>
+                    <div class="insurance-input">
+                        <input type="number" placeholder="500" class="insurance-value">
+                        <div class="shield-icon">🛡️</div>
+                    </div>
+                    <a href="#" class="coverage-link">See what is covered</a>
+                </div>
+
+                <div class="coupon-section">
+                    <div class="coupon-icon">🏷️</div>
+                    <span>APPLY COUPON</span>
+                    <span class="arrow-right">›</span>
+                </div>
+
+                <div class="delivery-section">
+                    <h4>Select Delivery Type</h4>
+                    <div class="delivery-option selected">
+                        <div class="truck-icon">🚚</div>
+                        <div class="delivery-info">
+                            <strong>SURFACE</strong>
+                            <p class="delivery-time">Delivery in 3 days</p>
+                        </div>
+                        <div class="delivery-price">₹211</div>
+                    </div>
+                </div>
+
+               <div class="payment-actions">
+    <button class="btn-pay">Pay ₹211</button>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<script src="js/pay.js"></script>
+</body>
+</html>

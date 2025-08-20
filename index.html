@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courier Pickup - Mobile</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Urbanist', Arial, sans-serif;
+      background-color: #fff
+    }
+    .hero-container {
+    height: 450px;
+    position: relative; 
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    position: absolute; 
+    top: 0;
+    left: 0;
+    z-index: -1; 
+    
+    object-fit: cover;
+}
+    .header {
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo img {
+      height: 70px;
+    }
+    .track-btn {
+      background-color: #1f1f1f;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    
+ /* App Store Row */
+.store-links {
+  position: absolute;   /* take it out of normal flow */
+  bottom: 20px;            /* distance from top */
+  left: 20px;          /* distance from right */
+  display: flex;
+  flex-direction: column; /* stack text above logos */
+  
+}
+
+/* Logos row */
+.logos {
+  display: flex;
+  gap: 8px; /* space between the two logos */
+}
+
+.logos img {
+  height: 30px;
+  cursor: pointer;
+
+}
+
+
+
+ 
+.form-section {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      margin: 15px;
+      color: black;
+      text-align: left;
+    }
+    .form-section h2 {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .input-field {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .submit-btn {
+  background-color: #0047ff;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background-color: #004ecc;
+}
+
+/* Discount Image */
+.footer-offer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 12px;
+  width: 100%;
+}
+
+.footer-img {
+  width: 100%;
+ height: auto;
+}
+
+/* App Store Buttons under form */
+.app-links {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.app-links img {
+  height: 40px;
+  cursor: pointer;
+}
+/* Footer */
+.footer {
+  background-color: #000a17;
+  padding: 15px 10px;
+  text-align: center;
+  color: white;
+  width: 100%;
+  
+}
+
+.footer-tagline {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer-services {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap; /* Allows wrapping for small devices */
+}
+
+.service-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1 1 80px;
+  min-width: 80px;
+}
+
+.service-item img {
+  max-width: 35px;
+  margin-bottom: 6px;
+}
+
+.service-item p {
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.2;
+}
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <img src="assets\images\Hopzy primary black & blue Pin.png" alt="Delhivery Direct">
+      </div>
+      <button class="track-btn">Track Orders</button>
+    </div>
+
+<div class="hero-container">
+        <img src="assets/images/hopzy.jpeg" alt="Example Image" class="hero-image">
+        
+     <div class="store-links">
+           <p style="font-size: 14px;">Download the app now</p>
+       <div class="logos">
+         <img src="assets/images/store.png" alt="App Store">
+          <img src="assets/images/apple.png" alt="Google Play">
+        </div>
+    </div>
+</div>
+    
+<div class="form-section">
+    <h2>Enter location details</h2>
+    <div class="location-wrapper">
+      <div class="location-line">
+        <span class="circle"></span>
+        <span class="dotted-line"></span>
+        <span class="pin"></span>
+      </div>
+      <div class="location-fields">
+        <input type="text" class="input-field" placeholder="Pickup pincode">
+        <input type="text" class="input-field" placeholder="Delivery pincode">
+        <button class="submit-btn">Ship Now</button>
+      </div>
+    </div>
+
+     <div class="footer-offer">
+      <img src="assets/images/discount.png" alt="Discount Offer" class="footer-img">
+    </div>
+
+    <div class="app-links">
+      <a href="#"><img src="assets/images/playstore-icon.png" alt="Get it on Google Play"></a>
+      <a href="#"><img src="assets/images/appstore-icon.png" alt="Download on the App Store"></a>
+    </div>
+</div>
+
+  <footer class="footer">
+    <p class="footer-tagline">
+      Break the traditional courier cycle with Hopzy doorstep pickup
+    </p>
+    <div class="footer-services">
+      <div class="service-item">
+        <img src="assets/images/pickup 1.png " alt="Door Step pick-up">
+        <p><strong>Door Step</strong> pick-up</p>
+      </div>
+      <div class="service-item">
+        <img src="assets/images/tracking 1.png" alt="Real-time tracking">
+        <p><strong>Real-time</strong> tracking</p>
+      </div>
+      <div class="service-item">
+        <img src="assets/images/delivery 1.png" alt="Faster, safer delivery">
+        <p><strong>Faster, safer</strong> delivery</p>
+      </div>
+    </div>
+  </footer>
+<script src="script.js"></script>
+   
+
+  
+
+</body>
+</html>

@@ -1,0 +1,1356 @@
+/* =================================
+   MOBILE FIRST STYLES (Default)
+   ================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0; 
+    font-family: 'Urbanist', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    background-image: url('https://static.vecteezy.com/system/resources/previews/002/295/295/original/city-skyline-with-thin-line-style-free-vector.jpg');
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: 100% auto;
+    background-attachment: fixed;
+}
+
+/* --- Main Header Container --- */
+.main-header {
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 10px 40px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.logo-img {
+    height: 80px; 
+}
+
+.main-container {
+    padding: 20px;
+}
+
+.content-area {
+    display: block;
+}
+
+.left-column, .right-column {
+    width: 100%;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: 1px solid #e5e7eb;
+}
+
+.mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.mobile-header h4 { font-size: 16px; }
+.step-counter { font-size: 12px; color: #888; }
+.back-arrow { font-size: 24px; font-weight: bold; }
+
+.desktop-header {
+    display: none;
+}
+
+.section { margin-top: 20px; }
+.section h5 { margin-bottom: 15px; font-size: 16px; font-weight: 600; }
+.packaging-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.option {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px 10px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+}
+.option img { height: 48px; margin-bottom: 12px; }
+.option.selected { border-color: #0047ff; background-color: #bfc2cc; }
+.disabled-input { background-color: #f3f4f6; padding: 15px; border-radius: 8px; color: #999; margin-top: 15px; }
+.btn-primary { background-color: #0047ff; color: white; border: none; padding: 15px 40px; border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.next-button-container { display: flex; justify-content: flex-end; margin-top: 20px; }
+.order-summary .section-title { font-size: 12px; font-weight: 500; color: #888; margin-top: 20px; margin-bottom: 15px; }
+.address-wrapper { display: flex; gap: 15px; }
+.address-line-container { display: flex; flex-direction: column; align-items: center; }
+.address-icon { width: 20px; height: 20px; flex-shrink: 0; border-radius: 50%; border: 4px solid white; outline: 2px solid; }
+.address-icon.pickup { outline-color: #0047ff; }
+.delivery-marker { width: 20px; height: auto; margin-top: 2px; }
+.dotted-line { border-left: 2px dotted #ccc; height: 100%; margin: 5px 0; }
+.address-text-container { display: flex; flex-direction: column; gap: 20px; width: 100%; }
+.address-entry { display: flex; justify-content: space-between; align-items: top; }
+.address-entry .subtext { font-size: 14px; color:  #1A1A1A; margin-top: 4px; }
+.dropdown-arrow { font-size: 20px; color: #1A1A1A; cursor: pointer; margin-left: 10px; font-weight: 900; }
+.summary-section {
+    margin-top: 20px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; 
+    padding: 15px 0;
+}
+
+.summary-label {
+    color: #6b7280;
+    font-size: 14px;
+    padding-right: 20px; 
+}
+
+.summary-value {
+    font-weight: 600;
+    text-align: right;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+@media (min-width: 768px) {
+    .main-container {
+        max-width: 1200px;
+        margin: 40px auto;
+    }
+
+    .stepper {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .step-line {
+        flex-grow: 1;
+        height: 2px;
+        background-color: #e5e7eb;
+        max-width: 80px;
+        margin-top: 13px;
+    }
+    .step.completed + .step-line {
+        background-color: #0047ff;
+    }
+    .step {
+        text-align: center;
+        width: 80px;
+    }
+    .step span {
+        font-size: 12px;
+        font-weight: 600;
+        color: #4b5563;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    .step.active span,
+    .step.completed span {
+        color: #0047ff;
+    }
+    .step-circle {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        margin: 0 auto 10px auto;
+        background-color: white;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid #1A1A1A;
+    }
+    .step-circle::before {
+        content: '';
+        display: block;
+        width: 8px;
+        height: 8px;
+        background-color: #d1d5db;
+        border-radius: 50%;
+    }
+    .step.active .step-circle {
+        border-color: #1A1A1A;
+    }
+    .step.active .step-circle::before {
+        background-color: #0047ff;
+    }
+    .step.completed .step-circle {
+        border-color: #0047ff;
+        background-color: #0047ff;
+        color: white;
+        font-size: 16px;
+    }
+    .step.completed .step-circle::before {
+        display: none;
+    }
+    
+    .content-area {
+        display: flex; 
+        gap: 30px;
+    }
+
+    .left-column { width: 35%; }
+    .right-column { width: 65%; }
+
+    .mobile-header { display: none; }
+    
+    .desktop-header {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+    .back-arrow-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .packaging-options {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+.package-summary img {
+    height: auto;
+    max-width: 50px;
+    margin-right: 10px; 
+}
+@media (max-width: 767px) {
+    .stepper {
+        display: none;
+    }
+}
+/* =================================
+   ADDITIONAL STYLES FOR SCHEDULE PAGE
+   ================================= */
+
+/* Package Summary Styling */
+.package-summary {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-top: 15px;
+    gap: 15px;
+}
+
+.package-icon {
+    height: 40px;
+    width: 40px;
+}
+
+.package-info {
+    flex-grow: 1;
+}
+
+.package-weight-badge {
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.weight-text {
+    font-size: 12px;
+    color: #666;
+    margin: 0;
+}
+
+
+.promo-banner {
+    display: none;
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.promo-content h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.promo-offer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.offer-badge {
+    background: white;
+    color: #ef4444;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.offer-text {
+    font-size: 14px;
+}
+
+.promo-btn {
+    background: white;
+    color: #ef4444;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Schedule Pickup Styling */
+.pickup-days {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.day {
+    text-align: center;
+    padding: 15px 20px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    cursor: pointer;
+    flex: 1;
+    max-width: 80px;
+}
+
+.day.selected {
+    border-color: #0047ff;
+    background-color: #f0f4ff;
+}
+
+.weekday {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.date {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+}
+
+.month {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-top: 2px;
+}
+
+/* Time Info */
+.time-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #f0f9ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.info-icon {
+    color: #0047ff;
+    font-size: 16px;
+    margin-top: 2px;
+}
+
+.time-text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Desktop Media Query Updates */
+@media (min-width: 768px) {
+    .pickup-days {
+        gap: 20px;
+    }
+    
+    .day {
+        max-width: 100px;
+    }
+    
+    .promo-banner {
+        margin-top: 30px;
+    }
+}
+
+
+
+/* =================================
+   SVG ARROW ICONS STYLING
+   ================================= */
+.mobile-header svg,
+.desktop-header svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    color: #1A1A1A;
+    cursor: pointer;
+}
+
+.back-arrow-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+
+/* Multi-Step Form Styles */
+.section {
+    margin-top: 20px;
+    display: none; 
+}
+
+.section.active {
+    display: block; 
+}
+
+/* Weight Options Styling */
+.weight-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.weight-option {
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.weight-option.selected {
+    border-color: #0047ff;
+    background-color: #f0f4ff;
+}
+
+.weight-badge {
+    display: block;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 8px;
+    color:  #ed1c24;
+}
+
+.weight-text {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Content Options Styling */
+.content-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.content-option {
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.content-option.selected {
+    border-color: #0047ff;
+    background-color: #f0f4ff;
+}
+
+.content-icon {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+/* Protect Options */
+.protect-options {
+    margin-top: 15px;
+}
+
+.protect-options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Preview Sections Styles */
+.preview-sections {
+    margin-top: 20px;
+}
+
+.preview-section {
+    padding: 15px 20px;
+    margin: 10px 0;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    transition: all 0.2s;
+}
+
+.preview-section.disabled {
+    color: #6c757d;
+    background-color: #f8f9fa;
+    cursor: not-allowed;
+}
+
+.preview-section h5 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #adb5bd;
+}
+
+.preview-section.completed {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+
+.preview-section.completed h5 {
+    color: #0c5460;
+}
+
+/* =================================
+   NEXT BUTTON INSIDE STEPS FIX
+   ================================= */
+
+/* Next Button Container */
+.next-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+/* Package Value Section */
+.package-value-section {
+    margin-top: 25px;
+}
+
+.package-value-section h5 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.value-input {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px 15px;
+    background: white;
+}
+
+.value-input span {
+    margin-right: 8px;
+    font-weight: 600;
+    color: #666;
+}
+
+.value-input input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    flex: 1;
+    background: transparent;
+}
+
+/* Insurance Section */
+.insurance-section {
+    margin-top: 25px;
+}
+
+.insurance-checkbox {
+    display: flex;
+    align-items: flex-start;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.insurance-checkbox input[type="checkbox"] {
+    margin-right: 15px;
+    margin-top: 5px;
+}
+
+.insurance-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.insurance-text strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.insurance-text p {
+    color: #666;
+    font-size: 14px;
+    margin: 0;
+}
+
+.insurance-icon {
+    font-size: 32px;
+    margin-left: 15px;
+}
+
+.coverage-link {
+    color: #0047ff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.terms-text {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.4;
+    margin: 0;
+}
+
+
+.card.package-details {
+    position: relative;
+    padding-bottom: 20px;
+}
+/* =================================
+   SUMMARY SECTIONS WITH EDIT BUTTONS
+   ================================= */
+
+.summary-sections {
+    margin-top: 25px;
+    position: relative; 
+    z-index: 1; 
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 10px 0;
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    transition: all 0.2s;
+    display: none !important;
+}
+
+.summary-item.show {
+    display: flex !important;
+}
+.summary-item:hover {
+    border-color: #0047ff;
+    background-color: #f0f4ff;
+}
+
+.summary-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.summary-icon {
+    font-size: 24px;
+    width: 40px;
+    text-align: center;
+}
+
+.summary-badge {
+    background-color: #0047ff;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    min-width: 40px;
+    text-align: center;
+}
+
+.summary-text {
+    flex: 1;
+}
+
+.summary-text h6 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.summary-text span {
+    font-size: 14px;
+    color: #666;
+}
+
+.edit-btn {
+    background-color: transparent;
+    color: #ed1c24;
+    border: 1px solid #ed1c24;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-transform: uppercase;
+}
+
+.edit-btn:hover {
+    background-color: #ed1c24;
+    color: white;
+}
+
+
+/* =================================
+   SUMMARY/PAYMENT PAGE STYLES
+   ================================= */
+
+/* Summary Headers with Check Icons */
+.summary-header {
+    display: flex;
+    align-items: center;
+    margin: 20px 0 15px 0;
+    gap: 10px;
+}
+
+.check-icon {
+    width: 20px;
+    height: 20px;
+    background:  #0047ff;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.summary-header h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    flex-grow: 1;
+}
+
+.change-btn {
+    background: none;
+    border: none;
+    color: #0047ff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Pickup Date Display */
+.pickup-date-display {
+    margin: 15px 0;
+}
+
+.date-badge {
+    background: #f0f4ff;
+    color: #1A1A1A;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid #e0e7ff;
+}
+
+/* Payment Details Section */
+.payment-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #1A1A1A;
+}
+
+/* Insurance Section */
+.insurance-section {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #e2e8f0;
+}
+
+.insurance-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.insurance-checkbox input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    accent-color: #0047ff;
+}
+
+.insurance-checkbox label {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.insurance-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.insurance-value {
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 14px;
+    width: 100px;
+}
+
+.insurance-value::placeholder {
+    color: #1A1A1A;
+}
+
+.shield-icon {
+    font-size: 18px;
+    color: #1A1A1A;
+}
+
+.coverage-link {
+    color: #0047ff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Coupon Section */
+.coupon-section {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    gap: 12px;
+}
+
+.coupon-icon {
+    font-size: 16px;
+    color: #0047ff;
+}
+
+.coupon-section span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    flex-grow: 1;
+}
+
+.arrow-right {
+    color: #9ca3af;
+    font-size: 18px;
+}
+
+/* Delivery Section */
+.delivery-section h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.delivery-option {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.delivery-option.selected {
+    border-color: #0047ff;
+    background: #f8faff;
+}
+
+.truck-icon {
+    font-size: 20px;
+    color: #0047ff;
+}
+
+.delivery-info {
+    flex-grow: 1;
+}
+
+.delivery-info strong {
+    font-size: 16px;
+    color: #1A1A1A;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.delivery-time {
+    font-size: 13px;
+    color: #1A1A1A;
+    margin: 0;
+}
+
+.delivery-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1A1A1A;
+}
+
+
+.step.active span,
+.step.completed span {
+    color: #0047ff !important;
+}
+
+.step.completed .step-circle {
+    border-color: #0047ff !important;
+    background-color: #0047ff !important;
+}
+
+.step.active .step-circle {
+    border-color: #0047ff !important;
+}
+
+.step.active .step-circle::before {
+    background-color: #0047ff !important;
+}
+
+.step.completed + .step-line {
+    background-color: #0047ff !important;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+    .insurance-input {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .delivery-option {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* =================================
+   PAYMENT PAGE STYLES
+   ================================= */
+
+   .payment-page {
+    background-color: #0047ff; 
+    background-image: none;   
+}
+
+.payment-page .main-container {
+    max-width: 1200px;
+    margin: 0 auto;    
+    padding: 40px 20px;
+}
+.payment-container {
+    display: flex;
+    gap: 20px;
+    width: 100%; 
+}
+
+/* Left Side - Price Summary */
+.price-summary-left {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.price-summary-card {
+    background: white;
+    color: #1A1A1A;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.price-summary-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.price-amount {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.user-info-card, .offers-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.user-info-card:hover, .offers-card:hover {
+    border-color: #0047ff;
+    background: #f8faff;
+}
+
+.user-icon, .offer-icon {
+    margin-right: 12px;
+    font-size: 16px;
+}
+
+.user-info-card span, .offers-card span {
+    flex-grow: 1;
+    font-size: 14px;
+    color: #333;
+}
+
+.arrow {
+    color: #9ca3af;
+    font-size: 18px;
+}
+
+/* Right Side - Payment Options */
+.payment-options-right {
+    flex: 1;
+}
+
+.payment-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.card-header-with-close {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.card-header-with-close h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.close-btn, .close-x {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #666;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.payment-sections {
+    display: flex;
+}
+
+.payment-section {
+    flex: 1;
+    padding: 25px;
+}
+
+.payment-section h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Payment Methods */
+.payment-method {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.payment-method:last-child {
+    border-bottom: none;
+}
+
+.method-info h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.offers-badge {
+    background: #0047ff;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.savings-text {
+    font-size: 12px;
+    color: #16a34a;
+    font-weight: 500;
+}
+
+.payment-icons {
+    display: flex;
+    gap: 8px;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.icon.gpay { background: white; color: white; }
+.icon.phonepe { background: white; color: white; }
+.icon.paytm { background: white; color: white; }
+.icon.amazon { background: white; color: white; }
+.icon.visa { background: white; color: white; }
+.icon.mastercard { background: white; color: white; }
+.icon.amex { background: white; color: white; }
+.icon.icici, .icon.hdfc, .icon.sbi, .icon.axis { 
+    background: #f3f4f6; 
+    color: #374151; 
+    border: 1px solid #d1d5db;
+}
+.icon.paylater { background: #dc2626; color: white; }
+
+/* Available Offers Section */
+.offers-section {
+    border-left: 1px solid #f1f5f9;
+}
+
+.offer-banner {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #f0f9ff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.offer-icon-large {
+    font-size: 20px;
+}
+
+.offer-banner span {
+    flex-grow: 1;
+    font-size: 13px;
+    color: #333;
+}
+
+.view-all-btn {
+    background: none;
+    border: none;
+    color: #0047ff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* QR Section */
+.qr-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.qr-left h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.qr-time {
+    font-size: 12px;
+    color: #666;
+}
+
+.qr-right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.qr-code {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-code img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.qr-info {
+    text-align: center;
+}
+
+.qr-info p {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.upi-apps {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 8px;
+    justify-content: center;
+}
+
+.app-icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; 
+}
+
+.app-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.qr-offers {
+    font-size: 11px;
+    color: #16a34a;
+    font-weight: 600;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .payment-container {
+        flex-direction: column;
+    }
+    
+    .price-summary-left {
+        width: 100%;
+    }
+    
+    .payment-sections {
+        flex-direction: column;
+    }
+    
+    .offers-section {
+        border-left: none;
+        border-top: 1px solid #f1f5f9;
+    }
+}
+
+.payment-actions {
+    display: flex;
+    justify-content: flex-end; 
+    padding: 20px 25px;
+    border-top: 1px solid #f1f5f9; 
+    background-color: #ffffff;
+}
+
+.btn-pay {
+    background-color: #0047ff; 
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: 'Urbanist', sans-serif;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-pay:hover {
+    background-color: #003bbf;
+}
+

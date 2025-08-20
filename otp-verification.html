@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Verify your number</title>
+<style>
+  body {
+    font-family: Urbanist, system-ui, Arial, sans-serif;
+    background-color: #fff;
+    padding: 20px;
+  }
+ .container {
+  width: 100%;
+  padding: 20px;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+/* New wrapper for arrow + logo */
+.logo-row {
+  display: flex;
+  align-items: center;   /* vertical center */
+  justify-content: flex-start;
+  gap: 12px;             /* space between arrow and logo */
+}
+
+.logo {
+  height: 70px;
+  width: auto;
+  display: block;
+}
+
+.back-arrow {
+  font-size: 24px;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+
+
+  h2 {
+    font-size: 20px;
+    margin: 20px 0 5px;
+  }
+  p {
+    font-size: 14px;
+    color: #666;
+    margin: 0 0 10px 0;
+  }
+  p span.link {
+    color: #1a73e8;
+    cursor: pointer;
+  }
+
+  .otp-inputs {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+  }
+  .otp-inputs input {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  .otp-inputs input:focus {
+    outline: none;
+    border-color: #1a73e8;
+  }
+  .timer {
+    font-size: 13px;
+    color: #777;
+  }
+
+  /* Next button styling */
+  .next-btn {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 30px auto 0;
+    padding: 12px;
+    background: #1a73e8;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+  }
+  .next-btn:hover {
+    background: #1558b0;
+  }
+</style>
+</head>
+<body>
+
+ <div class="header">
+  <div class="logo-row">
+    <span class="back-arrow" onclick="goBack()">&larr;</span>
+    <img src="assets/images/Hopzy primary black & blue Pin.png" alt="Hopzy Logo" class="logo">
+  </div>
+</div>
+<hr style="border: 0; border-top: 1px solid #ddd; margin: 0 0 20px;">
+
+
+    <h2>Verify your number</h2>
+    <p>We’ve sent a verification code to: <span id="phone-number">9301381743</span> ✎</p>
+
+    <div class="otp-inputs" id="otpInputs">
+      <input type="text" inputmode="numeric" maxlength="1" />
+      <input type="text" inputmode="numeric" maxlength="1" />
+      <input type="text" inputmode="numeric" maxlength="1" />
+      <input type="text" inputmode="numeric" maxlength="1" />
+      <input type="text" inputmode="numeric" maxlength="1" />
+      <input type="text" inputmode="numeric" maxlength="1" />
+    </div>
+
+    <p class="timer">Haven’t received the OTP? <span id="countdown">56s</span></p>
+
+    <!-- Next button -->
+    <button class="next-btn" id="nextBtn">Next</button>
+  </div>
+
+<script>
+  // OTP auto-advance and backspace
+  const inputs = document.querySelectorAll("#otpInputs input");
+  inputs.forEach((input, index) => {
+    input.addEventListener("input", () => {
+      input.value = input.value.replace(/\D/g, ""); // numeric only
+      if (input.value && index < inputs.length - 1) {
+        inputs[index + 1].focus();
+      }
+    });
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Backspace" && !input.value && index > 0) {
+        inputs[index - 1].focus();
+      }
+    });
+  });
+
+  // Countdown timer
+  let timeLeft = 56;
+  const countdownEl = document.getElementById("countdown");
+  const timer = setInterval(() => {
+    timeLeft--;
+    countdownEl.textContent = timeLeft + "s";
+    if (timeLeft <= 0) {
+      clearInterval(timer);
+      countdownEl.textContent = "Resend OTP";
+      countdownEl.classList.add('link');
+      countdownEl.addEventListener('click', () => {
+        timeLeft = 56;
+        countdownEl.classList.remove('link');
+        countdownEl.textContent = timeLeft + "s";
+        const newTimer = setInterval(() => {
+          timeLeft--;
+          countdownEl.textContent = timeLeft + "s";
+          if (timeLeft <= 0) {
+            clearInterval(newTimer);
+            countdownEl.textContent = "Resend OTP";
+            countdownEl.classList.add('link');
+          }
+        }, 1000);
+      }, { once: true });
+    }
+  }, 1000);
+
+
+  function goBack() {
+        window.location.href = "mob-no.html"; 
+    }
+  // Redirect on Next button click
+  document.getElementById("nextBtn").addEventListener("click", () => {
+    window.location.href = "pickup-address.html";
+  });
+</script>
+
+</body>
+</html>

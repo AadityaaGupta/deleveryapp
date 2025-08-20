@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Delivery Address</title>
+<style>
+  body {
+    font-family: 'Urbanist', Arial, sans-serif;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  .popup {
+    background: white;
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+  }
+   .back-arrow {
+        font-size: 22px;
+        cursor: pointer;
+        margin-right: 10px;
+    }
+
+  .popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 16px;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 8px;
+  }
+
+  .popup-header span {
+    cursor: pointer;
+    font-size: 20px;
+  }
+
+  .address-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #1a73e8;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .address-item svg {
+    width: 18px;
+    height: 18px;
+    fill: #1a73e8;
+  }
+
+  .address-item.selected {
+    background: #eaf3ff;
+    border: 1px solid #1a73e8;
+  }
+
+  .divider {
+    margin-top: 10px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  /* Footer inside popup */
+  .popup-footer {
+    margin-top: 20px;
+    text-align: right;
+  }
+
+  .btn {
+    background-color: #0047ff;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+
+  .submit-btn:hover {
+  background-color: #004ecc;
+}
+</style>
+</head>
+<body>
+
+<div class="popup" id="popupBox">
+  <div class="popup-header">
+    <span class="back-arrow" onclick="goBack()">&lt;</span>
+    Select Delivery Address
+    <span id="closePopup">&times;</span>
+  </div>
+
+  <div class="address-item" data-address="Add New Address">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 
+      0-2.5-1.12-2.5-2.5s1.12-2.5 
+      2.5-2.5 2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/>
+    </svg>
+    Add New Address
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- Footer inside popup -->
+  <div class="popup-footer">
+    <button class="btn" onclick="nextPage()">Next</button>
+  </div>
+</div>
+
+<script>
+  let selectedAddress = null;
+
+  // Close popup
+  document.getElementById("closePopup").addEventListener("click", () => {
+    document.getElementById("popupBox").style.display = "none";
+  });
+
+  // Select address
+  const addressItems = document.querySelectorAll(".address-item");
+
+  addressItems.forEach(item => {
+    item.addEventListener("click", () => {
+      addressItems.forEach(addr => addr.classList.remove("selected"));
+      item.classList.add("selected");
+      selectedAddress = item.dataset.address;
+      console.log("Selected Address:", selectedAddress);
+    });
+  });
+
+  // Next button function
+
+  function goBack() {
+        window.location.href = "pickup-info.html"; 
+    }
+  function nextPage() {
+
+    window.location.href = "add-delivery-address.html";
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pickup & Delivery</title>
+<style>
+    body {
+        font-family: 'Urbanist', Arial, sans-serif;
+        background: #fff;
+        margin: 0;
+        padding: 0;
+    }
+    /* Top bar */
+    .top-bar {
+        display: flex;
+        align-items: center;
+        padding: 12px 16px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .back-arrow {
+        font-size: 22px;
+        font-weight: bold;
+        margin-right: 10px;
+        cursor: pointer;
+    }
+    .top-bar h2 {
+        font-size: 18px;
+        font-weight: 600;
+        margin: 0;
+    }
+    /* Section headings */
+    h3 {
+        font-size: 14px;
+        font-weight: bold;
+        color: #555;
+        margin: 16px;
+    }
+    /* Pickup card */
+    .pickup-card {
+        border: 1px solid #e0e0e0;
+        border-radius: 10px;
+        padding: 12px;
+        margin: 0 16px;
+        box-shadow: 0px 1px 3px rgba(0,0,0,0.05);
+    }
+    .pickup-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .pickup-header .name {
+        font-weight: bold;
+    }
+    .pickup-details {
+        font-size: 13px;
+        color: #555;
+        margin-top: 6px;
+        line-height: 1.4;
+    }
+    .pickup-footer {
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+        margin-top: 10px;
+        color: #555;
+    }
+    /* Delivery box */
+    .delivery-box {
+        margin: 16px;
+        padding: 12px;
+        border: 1px solid #7b7bff;
+        border-radius: 8px;
+        color: #333;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+    }
+    /* Next button */
+    .footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 90%;
+        background: white;
+        border-top: 1px solid #e0e0e0;
+        padding: 12px 16px;
+        display: flex;
+        justify-content: flex-end;
+    }
+    .next-btn {
+        background-color: #0047ff;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="top-bar">
+    <span class="back-arrow" onclick="goBack()">&lt;</span>
+    <h2>Home</h2>
+</div>
+
+<!-- Pickup Address -->
+<h3>Pickup Address</h3>
+<div class="pickup-card">
+    <div class="pickup-header">
+        <div>
+            <span class="name">Devraj Rawat</span>
+        </div>
+        <span style="cursor:pointer;">&#10005;</span>
+    </div>
+    <div class="pickup-details">
+        flat no.5, aurobindo hospital, Indore, madhya pradesh - 453555
+    </div>
+    <div class="pickup-footer">
+        <span>🏠 Home</span>
+        <span>📞 +91 XXXXXXX1743</span>
+    </div>
+</div>
+
+<!-- Delivery Address -->
+<h3>Delivery Address</h3>
+<div class="delivery-box">
+    📍 Add Delivery Address
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    <button class="next-btn" onclick="nextpage()">Next</button>
+</div>
+<script>
+    function goBack() {
+        window.location.href = "basic-info.html"; 
+    }
+    function  nextpage(){
+                window.location.href = "delivery-add.html";
+
+    }
+</script>
+</body>
+</html>

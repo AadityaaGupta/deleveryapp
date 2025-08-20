@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hopzy - Schedule Pickup</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo-container">
+        <img src="image/hopzy_logo.png" alt="Hopzy Logo" class="logo-img">
+    </div>
+
+    <div class="stepper">
+        <div class="step completed">
+            <div class="step-circle">&#10003;</div>
+            <span>ADDRESS</span>
+        </div>
+        <div class="step-line completed"></div>
+        
+        <div class="step completed">
+            <div class="step-circle">&#10003;</div>
+            <span>PACKAGE</span>
+        </div>
+        <div class="step-line completed"></div>
+        
+        <div class="step active">
+            <div class="step-circle"></div>
+            <span>SCHEDULE</span>
+        </div>
+        <div class="step-line"></div>
+        
+        <div class="step">
+            <div class="step-circle"></div>
+            <span>SUMMARY</span>
+        </div>
+    </div>
+</header>
+
+<div class="main-container">
+    <div class="content-area">
+        
+        
+        <div class="left-column">
+            <div class="card order-summary">
+                <h3>Order Summary</h3>
+                <p class="section-title">ADDRESS DETAILS</p>
+                
+                <div class="address-wrapper">
+                    <div class="address-line-container">
+                        <div class="address-icon pickup"></div>
+                        <div class="dotted-line"></div>
+                        <img src="image/mark.jpg" alt="Delivery Location Icon" class="delivery-marker">
+                    </div>
+                    <div class="address-text-container">
+                        <div class="address-entry">
+                            <div class="text-details">
+                                <p><strong>Devraj Rawat (Pickup)</strong></p>
+                                <p class="subtext">Madhya pradesh - 453555</p>
+                            </div>
+                            <span class="dropdown-arrow">&#8964;</span>
+                        </div>
+                        <div class="address-entry">
+                            <div class="text-details">
+                                <p><strong>vishal (Delivery)</strong></p>
+                                <p class="subtext">Madhya pradesh - 458775</p>
+                            </div>
+                            <span class="dropdown-arrow">&#8964;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="section-title">PACKAGE DETAILS</p>
+                <div class="package-summary">
+                    <img src="image/envelope.png" alt="Envelope Icon" class="package-icon">
+                    <div class="package-info">
+                        <p><strong>Envelope / Pouch</strong></p>
+                        <p class="subtext">Books & Documents</p>
+                    </div>
+                    <div class="package-weight-badge">XS</div>
+                    <p class="weight-text">UPTO 0.5 KG</p>
+                </div>
+            </div>
+
+            
+            <div class="promo-banner">
+                <div class="promo-content">
+                    <h3>Courier Your Rakhi,<br>Anywhere in India.</h3>
+                    <div class="promo-offer">
+                        <span class="offer-badge">₹50</span>
+                        <span class="offer-text">on your first order</span>
+                    </div>
+                    <button class="promo-btn">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="right-column">
+            <div class="card schedule-pickup">
+                <div class="mobile-header">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 18l-6-6 6-6"/>
+    </svg>
+    <h4>Schedule your Pickup</h4>
+</div>
+
+<h4 class="desktop-header">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 18l-6-6 6-6"/>
+    </svg>
+    <span>Schedule your Pickup</span>
+</h4>
+
+
+                <p class="section-title">SELECT PICKUP DAY</p>
+                
+                <div class="pickup-days">
+                    <div class="day selected">
+                        <span class="weekday">SAT</span>
+                        <span class="date">16</span>
+                        <span class="month">Aug</span>
+                    </div>
+                    <div class="day">
+                        <span class="weekday">SUN</span>
+                        <span class="date">17</span>
+                        <span class="month">Aug</span>
+                    </div>
+                    <div class="day">
+                        <span class="weekday">MON</span>
+                        <span class="date">18</span>
+                        <span class="month">Aug</span>
+                    </div>
+                </div>
+
+                <div class="time-info">
+                    <div class="info-icon">ⓘ</div>
+                    <div class="time-text">
+                        <strong>17:33 hours remaining</strong> for the next pickup slot<br>
+                        Book before 2pm to get Same-Day Pickup at your doorstep.
+                    </div>
+                </div>
+
+                <div class="next-button-container">
+                    <button class="btn-primary">Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="js/summary.js"></script>
+</body>
+</html>
